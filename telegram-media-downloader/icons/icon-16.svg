@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs>
+    <style>
+      .icon-bg { fill: #0088cc; }
+      .icon-fg { fill: white; }
+    </style>
+  </defs>
+  <!-- Background -->
+  <rect class="icon-bg" width="16" height="16" rx="1.6"/>
+  <!-- Download arrow -->
+  <path class="icon-fg" d="M 8 3.2 L 8 9.6 M 5.6 8 L 8 10.4 L 10.4 8"/>
+  <!-- Download line -->
+  <line class="icon-fg" x1="4.8" y1="12" x2="11.2" y2="12" stroke="white" stroke-width="0.8"/>
+</svg>

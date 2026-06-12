@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "Telegram Media Downloader",
+  "description": "Download images, GIFs, videos, and voice messages from restricted Telegram channels",
+  "version": "1.0.0",
+  "author": "Nestor Qin",
+  "permissions": ["webRequest", "activeTab"],
+  "host_permissions": [
+    "https://web.telegram.org/*",
+    "https://webk.telegram.org/*",
+    "https://webz.telegram.org/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://web.telegram.org/*",
+        "https://webk.telegram.org/*",
+        "https://webz.telegram.org/*"
+      ],
+      "js": [
+        "utils/logger.js",
+        "utils/ui.js",
+        "utils/download.js",
+        "content.js"
+      ],
+      "css": ["styles.css"],
+      "run_at": "document_start"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon-16.svg",
+    "48": "icons/icon-48.svg",
+    "128": "icons/icon-128.svg",
+    "256": "icons/icon-256.svg"
+  },
+  "action": {
+    "default_title": "Telegram Media Downloader",
+    "default_icon": {
+      "16": "icons/icon-16.svg",
+      "48": "icons/icon-48.svg",
+      "128": "icons/icon-128.svg"
+    }
+  }
+}
